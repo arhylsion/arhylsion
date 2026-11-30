@@ -1,13 +1,7 @@
-<!--START_SECTION:waka-->
-
-```txt
-Day: 735
-
-Other              64 hrs 15 mins       ⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   12.85 %
-Python             58 hrs 58 mins       ⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   11.80 %
-PHP                22 hrs 4 mins        ⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   04.42 %
-JavaScript         16 hrs 57 mins       ⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   03.39 %
-Astro              10 hrs 6 mins        ⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   02.02 %
-```
-
-<!--END_SECTION:waka-->
+- 👋 Hi, I’m a newbie-ginning coder
+- 👀 I have interest in informatics, astronomy, and artificial intelligence
+- 🌱 I’m currently take a seat as vocational student and also code occasionally for fulfill my inner thoughts
+- 📑 Now i'm in a learning path to be a professional AI orchestrator (_😎_ for real)
+- ---
+- 🕯️ Make an issue then get the answer
+[👻on](https://github.com/arhylsion/arhylsion/issues/new)
